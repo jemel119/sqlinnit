@@ -3,7 +3,7 @@ mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
 $host = "localhost";
 $user = "jhenryatohengbe1";
-$pass = "jhenryatohengbe1";
+$pass = "YOUR_MYSQL_PASSWORD";
 $db = "jhenryatohengbe1";
 
 try {
