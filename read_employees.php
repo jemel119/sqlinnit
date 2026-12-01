@@ -19,6 +19,13 @@ $result = $conn->query(
 <body>
     <header>
         <h1>Employee Records</h1>
+        <nav aria-label="Employee navigation">
+            <a href="index.php">Home</a>
+            <a href="create_employee.php">Create Employee</a>
+            <a href="read_employees.php">View Employees</a>
+            <a href="update_employee.php">Update Salary</a>
+            <a href="delete_employee.php">Delete Employee</a>
+        </nav>
     </header>
 
     <main>
